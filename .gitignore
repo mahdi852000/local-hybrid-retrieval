@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PyCharm
+.idea/
+
+# Testing cache
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Local documents
+data/documents/*
+!data/documents/sample.txt
