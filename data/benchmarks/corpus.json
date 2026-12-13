@@ -1,0 +1,142 @@
+[
+  {
+    "id": "c01",
+    "document_id": "doc-opcua",
+    "text": "OPC UA is a platform-independent industrial communication standard supporting semantic information modelling.",
+    "page_number": 1,
+    "chunk_index": 0
+  },
+  {
+    "id": "c02",
+    "document_id": "doc-opcua",
+    "text": "Industrial machines exchange structured information through standardized interfaces.",
+    "page_number": 2,
+    "chunk_index": 1
+  },
+  {
+    "id": "c03",
+    "document_id": "doc-opcua",
+    "text": "OPC UA supports authentication, encryption and secure communication between industrial devices.",
+    "page_number": 3,
+    "chunk_index": 2
+  },
+  {
+    "id": "c04",
+    "document_id": "doc-retrieval",
+    "text": "BM25 ranks documents based on term frequency, inverse document frequency and document length.",
+    "page_number": 1,
+    "chunk_index": 0
+  },
+  {
+    "id": "c05",
+    "document_id": "doc-retrieval",
+    "text": "Semantic search uses dense vector representations to identify conceptually similar passages.",
+    "page_number": 2,
+    "chunk_index": 1
+  },
+  {
+    "id": "c06",
+    "document_id": "doc-retrieval",
+    "text": "Hybrid retrieval combines lexical and semantic search to improve document retrieval.",
+    "page_number": 3,
+    "chunk_index": 2
+  },
+  {
+    "id": "c07",
+    "document_id": "doc-retrieval",
+    "text": "Cross-encoders jointly process a query and a document to estimate their relevance.",
+    "page_number": 4,
+    "chunk_index": 3
+  },
+  {
+    "id": "c08",
+    "document_id": "doc-retrieval",
+    "text": "Reciprocal Rank Fusion combines ranked lists without requiring comparable relevance scores.",
+    "page_number": 5,
+    "chunk_index": 4
+  },
+  {
+    "id": "c09",
+    "document_id": "doc-medical",
+    "text": "A physician examines patients and provides appropriate treatment for illnesses.",
+    "page_number": 1,
+    "chunk_index": 0
+  },
+  {
+    "id": "c10",
+    "document_id": "doc-medical",
+    "text": "Medical imaging supports the diagnosis of diseases through visual examination of internal structures.",
+    "page_number": 2,
+    "chunk_index": 1
+  },
+  {
+    "id": "c11",
+    "document_id": "doc-energy",
+    "text": "Photovoltaic cells convert sunlight directly into electrical energy.",
+    "page_number": 1,
+    "chunk_index": 0
+  },
+  {
+    "id": "c12",
+    "document_id": "doc-energy",
+    "text": "Lithium-ion batteries store electrical energy through reversible electrochemical reactions.",
+    "page_number": 2,
+    "chunk_index": 1
+  },
+  {
+    "id": "c13",
+    "document_id": "doc-german-ai",
+    "text": "Künstliche Intelligenz ermöglicht die automatische Analyse großer Datenmengen.",
+    "page_number": 1,
+    "chunk_index": 0
+  },
+  {
+    "id": "c14",
+    "document_id": "doc-german-ai",
+    "text": "Neuronale Netze lernen komplexe Muster aus Trainingsdaten.",
+    "page_number": 2,
+    "chunk_index": 1
+  },
+  {
+    "id": "c15",
+    "document_id": "doc-german-security",
+    "text": "Die Verschlüsselung schützt vertrauliche Informationen vor unbefugtem Zugriff.",
+    "page_number": 1,
+    "chunk_index": 0
+  },
+  {
+    "id": "c16",
+    "document_id": "doc-german-security",
+    "text": "Datenschutz ist besonders wichtig bei der Verarbeitung personenbezogener Informationen.",
+    "page_number": 2,
+    "chunk_index": 1
+  },
+  {
+    "id": "c17",
+    "document_id": "doc-software",
+    "text": "Software architecture defines the structural organization and interactions of system components.",
+    "page_number": 1,
+    "chunk_index": 0
+  },
+  {
+    "id": "c18",
+    "document_id": "doc-software",
+    "text": "Automated software testing verifies expected system behaviour and detects regressions.",
+    "page_number": 2,
+    "chunk_index": 1
+  },
+  {
+    "id": "c19",
+    "document_id": "doc-database",
+    "text": "A database index accelerates access to stored records.",
+    "page_number": 1,
+    "chunk_index": 0
+  },
+  {
+    "id": "c20",
+    "document_id": "doc-finance",
+    "text": "A stock market index measures the performance of a group of publicly traded companies.",
+    "page_number": 1,
+    "chunk_index": 0
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "q01",
+    "query": "What is OPC UA?",
+    "category": "lexical",
+    "relevance": {"c01": 3, "c03": 2, "c02": 1}
+  },
+  {
+    "id": "q02",
+    "query": "BM25 term frequency",
+    "category": "lexical",
+    "relevance": {"c04": 3}
+  },
+  {
+    "id": "q03",
+    "query": "Reciprocal Rank Fusion",
+    "category": "lexical",
+    "relevance": {"c08": 3}
+  },
+  {
+    "id": "q04",
+    "query": "Doctor providing medical care",
+    "category": "semantic",
+    "relevance": {"c09": 3}
+  },
+  {
+    "id": "q05",
+    "query": "Generating power from solar radiation",
+    "category": "semantic",
+    "relevance": {"c11": 3}
+  },
+  {
+    "id": "q06",
+    "query": "Checking whether an application works correctly",
+    "category": "semantic",
+    "relevance": {"c18": 3}
+  },
+  {
+    "id": "q07",
+    "query": "How can artificial intelligence analyze large datasets?",
+    "category": "cross_lingual",
+    "relevance": {"c13": 3, "c14": 1}
+  },
+  {
+    "id": "q08",
+    "query": "How does encryption protect confidential information?",
+    "category": "cross_lingual",
+    "relevance": {"c15": 3, "c03": 2, "c16": 1}
+  },
+  {
+    "id": "q09",
+    "query": "Wie speichern Lithium-Ionen-Batterien Energie?",
+    "category": "cross_lingual",
+    "relevance": {"c12": 3}
+  },
+  {
+    "id": "q10",
+    "query": "Database index for faster record access",
+    "category": "disambiguation",
+    "relevance": {"c19": 3}
+  },
+  {
+    "id": "q11",
+    "query": "Index tracking stock market performance",
+    "category": "disambiguation",
+    "relevance": {"c20": 3}
+  },
+  {
+    "id": "q12",
+    "query": "Combining keyword search with vector search",
+    "category": "hybrid",
+    "relevance": {"c06": 3, "c08": 2, "c04": 1, "c05": 1}
+  },
+  {
+    "id": "q13",
+    "query": "Joint query and passage relevance scoring",
+    "category": "semantic",
+    "relevance": {"c07": 3}
+  },
+  {
+    "id": "q14",
+    "query": "Industrial communication security",
+    "category": "hybrid",
+    "relevance": {"c03": 3, "c01": 1, "c15": 1}
+  },
+  {
+    "id": "q15",
+    "query": "Welche Methoden ermöglichen eine semantische Dokumentensuche?",
+    "category": "cross_lingual",
+    "relevance": {"c05": 3, "c06": 2}
+  }
+]
