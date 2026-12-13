@@ -23,6 +23,10 @@ class HybridRetriever:
         self.candidate_k = candidate_k
         self._index_built = False
 
+    @property
+    def is_indexed(self) -> bool:
+        return self._index_built
+
     def build_index(self, chunks: list[Chunk]) -> None:
         self._index_built = False
 
