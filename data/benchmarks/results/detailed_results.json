@@ -1,0 +1,2792 @@
+[
+  {
+    "query_id": "q01",
+    "category": "lexical",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.2712960013013799,
+    "retrieved_ids": [
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q02",
+    "category": "lexical",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.11108100079582073,
+    "retrieved_ids": [
+      "c04"
+    ]
+  },
+  {
+    "query_id": "q03",
+    "category": "lexical",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.08442000034847297,
+    "retrieved_ids": [
+      "c08"
+    ]
+  },
+  {
+    "query_id": "q04",
+    "category": "semantic",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.09066200072993524,
+    "retrieved_ids": [
+      "c10"
+    ]
+  },
+  {
+    "query_id": "q05",
+    "category": "semantic",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.09679299910203554,
+    "retrieved_ids": []
+  },
+  {
+    "query_id": "q06",
+    "category": "semantic",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.10280499918735586,
+    "retrieved_ids": []
+  },
+  {
+    "query_id": "q07",
+    "category": "cross_lingual",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.10843599739018828,
+    "retrieved_ids": []
+  },
+  {
+    "query_id": "q08",
+    "category": "cross_lingual",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.42857142857142855,
+    "latency_ms": 0.13666000086232089,
+    "retrieved_ids": [
+      "c03"
+    ]
+  },
+  {
+    "query_id": "q09",
+    "category": "cross_lingual",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.12823300130548887,
+    "retrieved_ids": [
+      "c12"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "category": "disambiguation",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.10547100100666285,
+    "retrieved_ids": [
+      "c19"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "category": "disambiguation",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.11935599832213484,
+    "retrieved_ids": [
+      "c20"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "category": "hybrid",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.25,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.14285714285714285,
+    "latency_ms": 0.10068099800264463,
+    "retrieved_ids": [
+      "c05"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "category": "semantic",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.1035169989336282,
+    "retrieved_ids": [
+      "c07"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "category": "hybrid",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.07869900218793191,
+    "retrieved_ids": [
+      "c03"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "category": "cross_lingual",
+    "retrieval_method": "bm25",
+    "top_k": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.10051099889096804,
+    "retrieved_ids": []
+  },
+  {
+    "query_id": "q01",
+    "category": "lexical",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 15.27353200071957,
+    "retrieved_ids": [
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q02",
+    "category": "lexical",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.585491000005277,
+    "retrieved_ids": [
+      "c04"
+    ]
+  },
+  {
+    "query_id": "q03",
+    "category": "lexical",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 13.604952000605408,
+    "retrieved_ids": [
+      "c08"
+    ]
+  },
+  {
+    "query_id": "q04",
+    "category": "semantic",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.08599199890159,
+    "retrieved_ids": [
+      "c09"
+    ]
+  },
+  {
+    "query_id": "q05",
+    "category": "semantic",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 14.159213998937048,
+    "retrieved_ids": [
+      "c11"
+    ]
+  },
+  {
+    "query_id": "q06",
+    "category": "semantic",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 16.693675999704283,
+    "retrieved_ids": [
+      "c18"
+    ]
+  },
+  {
+    "query_id": "q07",
+    "category": "cross_lingual",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 17.651949998253258,
+    "retrieved_ids": [
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q08",
+    "category": "cross_lingual",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.639174001378706,
+    "retrieved_ids": [
+      "c15"
+    ]
+  },
+  {
+    "query_id": "q09",
+    "category": "cross_lingual",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 14.646362000348745,
+    "retrieved_ids": [
+      "c12"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "category": "disambiguation",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 14.75797500097542,
+    "retrieved_ids": [
+      "c19"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "category": "disambiguation",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.334623999573523,
+    "retrieved_ids": [
+      "c20"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "category": "hybrid",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.25,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.14285714285714285,
+    "latency_ms": 13.037540000368608,
+    "retrieved_ids": [
+      "c05"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "category": "semantic",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 14.213489997928264,
+    "retrieved_ids": [
+      "c07"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "category": "hybrid",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.210588000016287,
+    "retrieved_ids": [
+      "c03"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "category": "cross_lingual",
+    "retrieval_method": "semantic",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.42857142857142855,
+    "latency_ms": 14.941248002287466,
+    "retrieved_ids": [
+      "c06"
+    ]
+  },
+  {
+    "query_id": "q01",
+    "category": "lexical",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 13.11796099980711,
+    "retrieved_ids": [
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q02",
+    "category": "lexical",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 13.725982000323711,
+    "retrieved_ids": [
+      "c04"
+    ]
+  },
+  {
+    "query_id": "q03",
+    "category": "lexical",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 13.407233000179986,
+    "retrieved_ids": [
+      "c08"
+    ]
+  },
+  {
+    "query_id": "q04",
+    "category": "semantic",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 11.47965999916778,
+    "retrieved_ids": [
+      "c10"
+    ]
+  },
+  {
+    "query_id": "q05",
+    "category": "semantic",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 15.017788999102777,
+    "retrieved_ids": [
+      "c11"
+    ]
+  },
+  {
+    "query_id": "q06",
+    "category": "semantic",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 14.254726000217488,
+    "retrieved_ids": [
+      "c18"
+    ]
+  },
+  {
+    "query_id": "q07",
+    "category": "cross_lingual",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 13.105578000249807,
+    "retrieved_ids": [
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q08",
+    "category": "cross_lingual",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.42857142857142855,
+    "latency_ms": 12.970874002348864,
+    "retrieved_ids": [
+      "c03"
+    ]
+  },
+  {
+    "query_id": "q09",
+    "category": "cross_lingual",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 14.60223899994162,
+    "retrieved_ids": [
+      "c12"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "category": "disambiguation",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 14.12705199982156,
+    "retrieved_ids": [
+      "c19"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "category": "disambiguation",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 10.108214999490883,
+    "retrieved_ids": [
+      "c20"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "category": "hybrid",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.25,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.14285714285714285,
+    "latency_ms": 12.363754998659715,
+    "retrieved_ids": [
+      "c05"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "category": "semantic",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 13.070572997094132,
+    "retrieved_ids": [
+      "c07"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "category": "hybrid",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.047087999031646,
+    "retrieved_ids": [
+      "c03"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "category": "cross_lingual",
+    "retrieval_method": "hybrid",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.42857142857142855,
+    "latency_ms": 14.082044002861949,
+    "retrieved_ids": [
+      "c06"
+    ]
+  },
+  {
+    "query_id": "q01",
+    "category": "lexical",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 104.45804499977385,
+    "retrieved_ids": [
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q02",
+    "category": "lexical",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 107.97304500010796,
+    "retrieved_ids": [
+      "c04"
+    ]
+  },
+  {
+    "query_id": "q03",
+    "category": "lexical",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 98.81455099821324,
+    "retrieved_ids": [
+      "c08"
+    ]
+  },
+  {
+    "query_id": "q04",
+    "category": "semantic",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 91.7696620017523,
+    "retrieved_ids": [
+      "c09"
+    ]
+  },
+  {
+    "query_id": "q05",
+    "category": "semantic",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 106.27802900125971,
+    "retrieved_ids": [
+      "c11"
+    ]
+  },
+  {
+    "query_id": "q06",
+    "category": "semantic",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 106.72731899830978,
+    "retrieved_ids": [
+      "c16"
+    ]
+  },
+  {
+    "query_id": "q07",
+    "category": "cross_lingual",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 119.9623819993576,
+    "retrieved_ids": [
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q08",
+    "category": "cross_lingual",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 113.61939199923654,
+    "retrieved_ids": [
+      "c15"
+    ]
+  },
+  {
+    "query_id": "q09",
+    "category": "cross_lingual",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 122.62685699897702,
+    "retrieved_ids": [
+      "c12"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "category": "disambiguation",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 99.61753099923953,
+    "retrieved_ids": [
+      "c19"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "category": "disambiguation",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 95.00011799900676,
+    "retrieved_ids": [
+      "c20"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "category": "hybrid",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.25,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.14285714285714285,
+    "latency_ms": 106.64803100007703,
+    "retrieved_ids": [
+      "c05"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "category": "semantic",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 114.99866200028919,
+    "retrieved_ids": [
+      "c07"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "category": "hybrid",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 92.85577900300268,
+    "retrieved_ids": [
+      "c03"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "category": "cross_lingual",
+    "retrieval_method": "reranked",
+    "top_k": 1,
+    "precision": 1.0,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.42857142857142855,
+    "latency_ms": 118.04859600306372,
+    "retrieved_ids": [
+      "c06"
+    ]
+  },
+  {
+    "query_id": "q01",
+    "category": "lexical",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9467676761267002,
+    "latency_ms": 0.1511369991931133,
+    "retrieved_ids": [
+      "c01",
+      "c03"
+    ]
+  },
+  {
+    "query_id": "q02",
+    "category": "lexical",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.05901199983782135,
+    "retrieved_ids": [
+      "c04"
+    ]
+  },
+  {
+    "query_id": "q03",
+    "category": "lexical",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.07823799751349725,
+    "retrieved_ids": [
+      "c08"
+    ]
+  },
+  {
+    "query_id": "q04",
+    "category": "semantic",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.07532300151069649,
+    "retrieved_ids": [
+      "c10"
+    ]
+  },
+  {
+    "query_id": "q05",
+    "category": "semantic",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.06527399818878621,
+    "retrieved_ids": []
+  },
+  {
+    "query_id": "q06",
+    "category": "semantic",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.06575500083272345,
+    "retrieved_ids": []
+  },
+  {
+    "query_id": "q07",
+    "category": "cross_lingual",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.07134499901439995,
+    "retrieved_ids": []
+  },
+  {
+    "query_id": "q08",
+    "category": "cross_lingual",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.31939394323979897,
+    "latency_ms": 0.06645599933108315,
+    "retrieved_ids": [
+      "c03",
+      "c02",
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q09",
+    "category": "cross_lingual",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.06579500040970743,
+    "retrieved_ids": [
+      "c12"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "category": "disambiguation",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.06735799979651347,
+    "retrieved_ids": [
+      "c19",
+      "c09",
+      "c20"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "category": "disambiguation",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.06121600017650053,
+    "retrieved_ids": [
+      "c20",
+      "c19"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "category": "hybrid",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.5766666455144387,
+    "latency_ms": 0.06633600060013123,
+    "retrieved_ids": [
+      "c05",
+      "c06"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "category": "semantic",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.06790899715269916,
+    "retrieved_ids": [
+      "c07",
+      "c08",
+      "c09"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "category": "hybrid",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.938506417451168,
+    "latency_ms": 0.05187799979466945,
+    "retrieved_ids": [
+      "c03",
+      "c01",
+      "c02"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "category": "cross_lingual",
+    "retrieval_method": "bm25",
+    "top_k": 3,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.06618599945795722,
+    "retrieved_ids": []
+  },
+  {
+    "query_id": "q01",
+    "category": "lexical",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.091534001025138,
+    "retrieved_ids": [
+      "c01",
+      "c03",
+      "c02"
+    ]
+  },
+  {
+    "query_id": "q02",
+    "category": "lexical",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 10.517783000977943,
+    "retrieved_ids": [
+      "c04",
+      "c20",
+      "c18"
+    ]
+  },
+  {
+    "query_id": "q03",
+    "category": "lexical",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.109181999927387,
+    "retrieved_ids": [
+      "c08",
+      "c07",
+      "c20"
+    ]
+  },
+  {
+    "query_id": "q04",
+    "category": "semantic",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.354857997706858,
+    "retrieved_ids": [
+      "c09",
+      "c10",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q05",
+    "category": "semantic",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.863218998769298,
+    "retrieved_ids": [
+      "c11",
+      "c12",
+      "c16"
+    ]
+  },
+  {
+    "query_id": "q06",
+    "category": "semantic",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 13.492404003045522,
+    "retrieved_ids": [
+      "c18",
+      "c07",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q07",
+    "category": "cross_lingual",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9173194127129571,
+    "latency_ms": 10.754981998616131,
+    "retrieved_ids": [
+      "c13",
+      "c18",
+      "c07"
+    ]
+  },
+  {
+    "query_id": "q08",
+    "category": "cross_lingual",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9721212198129313,
+    "latency_ms": 11.74919099867111,
+    "retrieved_ids": [
+      "c15",
+      "c16",
+      "c03"
+    ]
+  },
+  {
+    "query_id": "q09",
+    "category": "cross_lingual",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.562230000185082,
+    "retrieved_ids": [
+      "c12",
+      "c11",
+      "c03"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "category": "disambiguation",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 9.587746000761399,
+    "retrieved_ids": [
+      "c19",
+      "c06",
+      "c16"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "category": "disambiguation",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 10.668840001017088,
+    "retrieved_ids": [
+      "c20",
+      "c19",
+      "c08"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "category": "hybrid",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.5766666455144387,
+    "latency_ms": 9.830286999203963,
+    "retrieved_ids": [
+      "c05",
+      "c06",
+      "c07"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "category": "semantic",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.906852000014624,
+    "retrieved_ids": [
+      "c07",
+      "c08",
+      "c06"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "category": "hybrid",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9224037382324788,
+    "latency_ms": 9.684240001661237,
+    "retrieved_ids": [
+      "c03",
+      "c02",
+      "c15"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "category": "cross_lingual",
+    "retrieval_method": "semantic",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.7309292742059024,
+    "latency_ms": 11.175251998793101,
+    "retrieved_ids": [
+      "c06",
+      "c07",
+      "c05"
+    ]
+  },
+  {
+    "query_id": "q01",
+    "category": "lexical",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.660674001381267,
+    "retrieved_ids": [
+      "c01",
+      "c03",
+      "c02"
+    ]
+  },
+  {
+    "query_id": "q02",
+    "category": "lexical",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.558500002138317,
+    "retrieved_ids": [
+      "c04",
+      "c20",
+      "c18"
+    ]
+  },
+  {
+    "query_id": "q03",
+    "category": "lexical",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.494713999330997,
+    "retrieved_ids": [
+      "c08",
+      "c07",
+      "c20"
+    ]
+  },
+  {
+    "query_id": "q04",
+    "category": "semantic",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 0.5,
+    "ndcg": 0.6309297535714575,
+    "latency_ms": 10.909169999649748,
+    "retrieved_ids": [
+      "c10",
+      "c09",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q05",
+    "category": "semantic",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.028873999748612,
+    "retrieved_ids": [
+      "c11",
+      "c12",
+      "c16"
+    ]
+  },
+  {
+    "query_id": "q06",
+    "category": "semantic",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.408854999899631,
+    "retrieved_ids": [
+      "c18",
+      "c07",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q07",
+    "category": "cross_lingual",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9173194127129571,
+    "latency_ms": 12.904343999252887,
+    "retrieved_ids": [
+      "c13",
+      "c18",
+      "c07"
+    ]
+  },
+  {
+    "query_id": "q08",
+    "category": "cross_lingual",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.31939394323979897,
+    "latency_ms": 12.359931999526452,
+    "retrieved_ids": [
+      "c03",
+      "c02",
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q09",
+    "category": "cross_lingual",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 13.865782999346266,
+    "retrieved_ids": [
+      "c12",
+      "c11",
+      "c03"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "category": "disambiguation",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.425337997934548,
+    "retrieved_ids": [
+      "c19",
+      "c20",
+      "c09"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "category": "disambiguation",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.222268000186887,
+    "retrieved_ids": [
+      "c20",
+      "c19",
+      "c08"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "category": "hybrid",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.5766666455144387,
+    "latency_ms": 12.024167001072783,
+    "retrieved_ids": [
+      "c05",
+      "c06",
+      "c07"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "category": "semantic",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.737060998711968,
+    "retrieved_ids": [
+      "c07",
+      "c08",
+      "c06"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "category": "hybrid",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9224037382324788,
+    "latency_ms": 10.794928999530384,
+    "retrieved_ids": [
+      "c03",
+      "c02",
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "category": "cross_lingual",
+    "retrieval_method": "hybrid",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.7309292742059024,
+    "latency_ms": 11.912211000890238,
+    "retrieved_ids": [
+      "c06",
+      "c07",
+      "c05"
+    ]
+  },
+  {
+    "query_id": "q01",
+    "category": "lexical",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9467676761267002,
+    "latency_ms": 103.10865100109368,
+    "retrieved_ids": [
+      "c01",
+      "c03",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q02",
+    "category": "lexical",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 100.11862600003951,
+    "retrieved_ids": [
+      "c04",
+      "c20",
+      "c15"
+    ]
+  },
+  {
+    "query_id": "q03",
+    "category": "lexical",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 98.79838399865548,
+    "retrieved_ids": [
+      "c08",
+      "c06",
+      "c07"
+    ]
+  },
+  {
+    "query_id": "q04",
+    "category": "semantic",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 97.88348300207872,
+    "retrieved_ids": [
+      "c09",
+      "c07",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q05",
+    "category": "semantic",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 106.13001599995187,
+    "retrieved_ids": [
+      "c11",
+      "c15",
+      "c09"
+    ]
+  },
+  {
+    "query_id": "q06",
+    "category": "semantic",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 0.5,
+    "ndcg": 0.6309297535714575,
+    "latency_ms": 104.8287409976183,
+    "retrieved_ids": [
+      "c16",
+      "c18",
+      "c15"
+    ]
+  },
+  {
+    "query_id": "q07",
+    "category": "cross_lingual",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9173194127129571,
+    "latency_ms": 114.0755930027808,
+    "retrieved_ids": [
+      "c13",
+      "c15",
+      "c16"
+    ]
+  },
+  {
+    "query_id": "q08",
+    "category": "cross_lingual",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.8124242481930318,
+    "latency_ms": 115.38957899756497,
+    "retrieved_ids": [
+      "c15",
+      "c16",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q09",
+    "category": "cross_lingual",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 123.28182300188928,
+    "retrieved_ids": [
+      "c12",
+      "c02",
+      "c11"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "category": "disambiguation",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 111.45539800054394,
+    "retrieved_ids": [
+      "c19",
+      "c03",
+      "c04"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "category": "disambiguation",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 94.00393200121471,
+    "retrieved_ids": [
+      "c20",
+      "c07",
+      "c19"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "category": "hybrid",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 0.25,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.10646464774659967,
+    "latency_ms": 110.7803459999559,
+    "retrieved_ids": [
+      "c05",
+      "c07",
+      "c14"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "category": "semantic",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 111.13045700039947,
+    "retrieved_ids": [
+      "c07",
+      "c08",
+      "c05"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "category": "hybrid",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.938506417451168,
+    "latency_ms": 97.41976000077557,
+    "retrieved_ids": [
+      "c03",
+      "c01",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "category": "cross_lingual",
+    "retrieval_method": "reranked",
+    "top_k": 3,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.8339912323981488,
+    "latency_ms": 113.16065899882233,
+    "retrieved_ids": [
+      "c06",
+      "c05",
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q01",
+    "category": "lexical",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9467676761267002,
+    "latency_ms": 0.202053997782059,
+    "retrieved_ids": [
+      "c01",
+      "c03"
+    ]
+  },
+  {
+    "query_id": "q02",
+    "category": "lexical",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.0904119988263119,
+    "retrieved_ids": [
+      "c04"
+    ]
+  },
+  {
+    "query_id": "q03",
+    "category": "lexical",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.0822059992060531,
+    "retrieved_ids": [
+      "c08"
+    ]
+  },
+  {
+    "query_id": "q04",
+    "category": "semantic",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.1296459995501209,
+    "retrieved_ids": [
+      "c10"
+    ]
+  },
+  {
+    "query_id": "q05",
+    "category": "semantic",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.13445500007946976,
+    "retrieved_ids": []
+  },
+  {
+    "query_id": "q06",
+    "category": "semantic",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.11354500020388514,
+    "retrieved_ids": []
+  },
+  {
+    "query_id": "q07",
+    "category": "cross_lingual",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.11054000060539693,
+    "retrieved_ids": []
+  },
+  {
+    "query_id": "q08",
+    "category": "cross_lingual",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.31939394323979897,
+    "latency_ms": 0.10580000162008218,
+    "retrieved_ids": [
+      "c03",
+      "c02",
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q09",
+    "category": "cross_lingual",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.13960499927634373,
+    "retrieved_ids": [
+      "c12"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "category": "disambiguation",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.10813500193762593,
+    "retrieved_ids": [
+      "c19",
+      "c09",
+      "c20"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "category": "disambiguation",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.09516999853076413,
+    "retrieved_ids": [
+      "c20",
+      "c19"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "category": "hybrid",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.4,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.5513846512949551,
+    "latency_ms": 0.10076100079459138,
+    "retrieved_ids": [
+      "c05",
+      "c06"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "category": "semantic",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 0.10423799903946929,
+    "retrieved_ids": [
+      "c07",
+      "c08",
+      "c09",
+      "c18",
+      "c03"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "category": "hybrid",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.938506417451168,
+    "latency_ms": 0.0799509980424773,
+    "retrieved_ids": [
+      "c03",
+      "c01",
+      "c02"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "category": "cross_lingual",
+    "retrieval_method": "bm25",
+    "top_k": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "reciprocal_rank": 0.0,
+    "ndcg": 0.0,
+    "latency_ms": 0.10085199755849317,
+    "retrieved_ids": []
+  },
+  {
+    "query_id": "q01",
+    "category": "lexical",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.6,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 13.836956000886858,
+    "retrieved_ids": [
+      "c01",
+      "c03",
+      "c02",
+      "c17",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q02",
+    "category": "lexical",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.92992399976356,
+    "retrieved_ids": [
+      "c04",
+      "c20",
+      "c18",
+      "c02",
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q03",
+    "category": "lexical",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.101389001851203,
+    "retrieved_ids": [
+      "c08",
+      "c07",
+      "c20",
+      "c19",
+      "c05"
+    ]
+  },
+  {
+    "query_id": "q04",
+    "category": "semantic",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 8.20207599826972,
+    "retrieved_ids": [
+      "c09",
+      "c10",
+      "c13",
+      "c02",
+      "c16"
+    ]
+  },
+  {
+    "query_id": "q05",
+    "category": "semantic",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 10.86876800036407,
+    "retrieved_ids": [
+      "c11",
+      "c12",
+      "c16",
+      "c03",
+      "c02"
+    ]
+  },
+  {
+    "query_id": "q06",
+    "category": "semantic",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.94408100147848,
+    "retrieved_ids": [
+      "c18",
+      "c07",
+      "c13",
+      "c17",
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q07",
+    "category": "cross_lingual",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.4,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9680147827042069,
+    "latency_ms": 12.029362998873694,
+    "retrieved_ids": [
+      "c13",
+      "c18",
+      "c07",
+      "c02",
+      "c14"
+    ]
+  },
+  {
+    "query_id": "q08",
+    "category": "cross_lingual",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.6,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9721212198129313,
+    "latency_ms": 12.672404998738784,
+    "retrieved_ids": [
+      "c15",
+      "c16",
+      "c03",
+      "c01",
+      "c02"
+    ]
+  },
+  {
+    "query_id": "q09",
+    "category": "cross_lingual",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.456606000137981,
+    "retrieved_ids": [
+      "c12",
+      "c11",
+      "c03",
+      "c16",
+      "c02"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "category": "disambiguation",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 10.95149699904141,
+    "retrieved_ids": [
+      "c19",
+      "c06",
+      "c16",
+      "c13",
+      "c20"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "category": "disambiguation",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 10.798265997436829,
+    "retrieved_ids": [
+      "c20",
+      "c19",
+      "c08",
+      "c18",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "category": "hybrid",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.6,
+    "recall": 0.75,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.6829094815385868,
+    "latency_ms": 11.276193003141088,
+    "retrieved_ids": [
+      "c05",
+      "c06",
+      "c07",
+      "c08",
+      "c19"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "category": "semantic",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 13.656054998136824,
+    "retrieved_ids": [
+      "c07",
+      "c08",
+      "c06",
+      "c19",
+      "c05"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "category": "hybrid",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.6,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9699816683043281,
+    "latency_ms": 10.374971003329847,
+    "retrieved_ids": [
+      "c03",
+      "c02",
+      "c15",
+      "c16",
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "category": "cross_lingual",
+    "retrieval_method": "semantic",
+    "top_k": 5,
+    "precision": 0.4,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.7309292742059024,
+    "latency_ms": 11.558909998711897,
+    "retrieved_ids": [
+      "c06",
+      "c07",
+      "c05",
+      "c04",
+      "c16"
+    ]
+  },
+  {
+    "query_id": "q01",
+    "category": "lexical",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.6,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.516798000433482,
+    "retrieved_ids": [
+      "c01",
+      "c03",
+      "c02",
+      "c17",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q02",
+    "category": "lexical",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 12.866191002103733,
+    "retrieved_ids": [
+      "c04",
+      "c20",
+      "c18",
+      "c02",
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q03",
+    "category": "lexical",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.799936997704208,
+    "retrieved_ids": [
+      "c08",
+      "c07",
+      "c20",
+      "c19",
+      "c05"
+    ]
+  },
+  {
+    "query_id": "q04",
+    "category": "semantic",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 0.5,
+    "ndcg": 0.6309297535714575,
+    "latency_ms": 11.183472000993788,
+    "retrieved_ids": [
+      "c10",
+      "c09",
+      "c13",
+      "c02",
+      "c16"
+    ]
+  },
+  {
+    "query_id": "q05",
+    "category": "semantic",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 10.92880500073079,
+    "retrieved_ids": [
+      "c11",
+      "c12",
+      "c16",
+      "c03",
+      "c02"
+    ]
+  },
+  {
+    "query_id": "q06",
+    "category": "semantic",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 10.718904999521328,
+    "retrieved_ids": [
+      "c18",
+      "c07",
+      "c13",
+      "c17",
+      "c01"
+    ]
+  },
+  {
+    "query_id": "q07",
+    "category": "cross_lingual",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.4,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9680147827042069,
+    "latency_ms": 14.845327001239639,
+    "retrieved_ids": [
+      "c13",
+      "c18",
+      "c07",
+      "c02",
+      "c14"
+    ]
+  },
+  {
+    "query_id": "q08",
+    "category": "cross_lingual",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.6,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.68154288742782,
+    "latency_ms": 11.466769999969983,
+    "retrieved_ids": [
+      "c03",
+      "c02",
+      "c01",
+      "c15",
+      "c16"
+    ]
+  },
+  {
+    "query_id": "q09",
+    "category": "cross_lingual",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 13.395468002272537,
+    "retrieved_ids": [
+      "c12",
+      "c11",
+      "c03",
+      "c16",
+      "c02"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "category": "disambiguation",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 13.517385999875842,
+    "retrieved_ids": [
+      "c19",
+      "c20",
+      "c09",
+      "c06",
+      "c16"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "category": "disambiguation",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.84375799857662,
+    "retrieved_ids": [
+      "c20",
+      "c19",
+      "c08",
+      "c18",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "category": "hybrid",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.6,
+    "recall": 0.75,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.6829094815385868,
+    "latency_ms": 11.432480001531076,
+    "retrieved_ids": [
+      "c05",
+      "c06",
+      "c07",
+      "c08",
+      "c19"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "category": "semantic",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 11.294297997665126,
+    "retrieved_ids": [
+      "c07",
+      "c08",
+      "c06",
+      "c18",
+      "c04"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "category": "hybrid",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.6,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9753714271839448,
+    "latency_ms": 10.796957998536527,
+    "retrieved_ids": [
+      "c03",
+      "c02",
+      "c01",
+      "c15",
+      "c16"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "category": "cross_lingual",
+    "retrieval_method": "hybrid",
+    "top_k": 5,
+    "precision": 0.4,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.7309292742059024,
+    "latency_ms": 11.063940000894945,
+    "retrieved_ids": [
+      "c06",
+      "c07",
+      "c05",
+      "c04",
+      "c16"
+    ]
+  },
+  {
+    "query_id": "q01",
+    "category": "lexical",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9467676761267002,
+    "latency_ms": 100.71437100123148,
+    "retrieved_ids": [
+      "c01",
+      "c03",
+      "c13",
+      "c20",
+      "c18"
+    ]
+  },
+  {
+    "query_id": "q02",
+    "category": "lexical",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 106.65967000022647,
+    "retrieved_ids": [
+      "c04",
+      "c20",
+      "c15",
+      "c13",
+      "c09"
+    ]
+  },
+  {
+    "query_id": "q03",
+    "category": "lexical",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 108.1683480006177,
+    "retrieved_ids": [
+      "c08",
+      "c06",
+      "c07",
+      "c05",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q04",
+    "category": "semantic",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 98.55315399909159,
+    "retrieved_ids": [
+      "c09",
+      "c07",
+      "c13",
+      "c10",
+      "c15"
+    ]
+  },
+  {
+    "query_id": "q05",
+    "category": "semantic",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 106.9868119993771,
+    "retrieved_ids": [
+      "c11",
+      "c15",
+      "c09",
+      "c07",
+      "c12"
+    ]
+  },
+  {
+    "query_id": "q06",
+    "category": "semantic",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 0.5,
+    "ndcg": 0.6309297535714575,
+    "latency_ms": 109.13516099753906,
+    "retrieved_ids": [
+      "c16",
+      "c18",
+      "c15",
+      "c13",
+      "c10"
+    ]
+  },
+  {
+    "query_id": "q07",
+    "category": "cross_lingual",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 0.5,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9173194127129571,
+    "latency_ms": 130.74352799958433,
+    "retrieved_ids": [
+      "c13",
+      "c15",
+      "c16",
+      "c19",
+      "c07"
+    ]
+  },
+  {
+    "query_id": "q08",
+    "category": "cross_lingual",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.8124242481930318,
+    "latency_ms": 110.04094200325198,
+    "retrieved_ids": [
+      "c15",
+      "c16",
+      "c13",
+      "c07",
+      "c19"
+    ]
+  },
+  {
+    "query_id": "q09",
+    "category": "cross_lingual",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 131.35858299938263,
+    "retrieved_ids": [
+      "c12",
+      "c02",
+      "c11",
+      "c07",
+      "c19"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "category": "disambiguation",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 100.09303600236308,
+    "retrieved_ids": [
+      "c19",
+      "c03",
+      "c04",
+      "c13",
+      "c07"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "category": "disambiguation",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 108.63230700124404,
+    "retrieved_ids": [
+      "c20",
+      "c07",
+      "c19",
+      "c15",
+      "c13"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "category": "hybrid",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 0.25,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.10179706617265982,
+    "latency_ms": 105.69883599964669,
+    "retrieved_ids": [
+      "c05",
+      "c07",
+      "c14",
+      "c15",
+      "c09"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "category": "semantic",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.2,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 1.0,
+    "latency_ms": 114.56608099979348,
+    "retrieved_ids": [
+      "c07",
+      "c08",
+      "c05",
+      "c06",
+      "c15"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "category": "hybrid",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.6,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.9860843475230173,
+    "latency_ms": 98.79015000115032,
+    "retrieved_ids": [
+      "c03",
+      "c01",
+      "c13",
+      "c16",
+      "c15"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "category": "cross_lingual",
+    "retrieval_method": "reranked",
+    "top_k": 5,
+    "precision": 0.4,
+    "recall": 1.0,
+    "reciprocal_rank": 1.0,
+    "ndcg": 0.8339912323981488,
+    "latency_ms": 114.34889799784287,
+    "retrieved_ids": [
+      "c06",
+      "c05",
+      "c01",
+      "c07",
+      "c15"
+    ]
+  }
+]

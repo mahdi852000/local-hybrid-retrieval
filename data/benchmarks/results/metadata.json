@@ -1,0 +1,12 @@
+{
+  "corpus_size": 20,
+  "query_count": 15,
+  "top_k_values": [
+    1,
+    3,
+    5
+  ],
+  "total_evaluations": 180,
+  "model_loading_seconds": 3.99020608200226,
+  "indexing_seconds": 0.08226198500051396
+}
