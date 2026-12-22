@@ -14,6 +14,10 @@ from src.retrieval.hybrid_retriever import HybridRetriever
 from src.retrieval.retrieval_pipeline import RetrievalPipeline
 
 from src.reranking.cross_encoder_reranker import CrossEncoderReranker
+from src.generation.context_builder import ContextBuilder
+from src.generation.prompt_builder import PromptBuilder
+from src.generation.ollama_client import OllamaClient
+from src.rag.rag_pipeline import RAGPipeline
 
 
 def parse_arguments():
@@ -62,6 +66,18 @@ def parse_arguments():
         type=int,
         default=30,
         help="Number of overlapping words"
+    )
+    parser.add_argument(
+        "--generate",
+        action="store_true",
+        help="Generate an answer using a local LLM"
+    )
+
+    parser.add_argument(
+        "--model",
+        type=str,
+        default="qwen3:8b",
+        help="Ollama model name"
     )
 
     args = parser.parse_args()
@@ -160,6 +176,62 @@ def main():
     print("Building retrieval index...")
 
     pipeline.build_index(all_chunks)
+
+    if args.generate:
+
+        rag_pipeline = RAGPipeline(
+            retrieval_pipeline=pipeline,
+            context_builder=ContextBuilder(),
+            prompt_builder=PromptBuilder(),
+            ollama_client=OllamaClient(
+                model=args.model
+            )
+        )
+
+        print(f"\nQuery: {args.query}")
+        print(f"Mode: {args.mode}")
+        print(f"Model: {args.model}")
+        print("\nGenerating answer...")
+
+        start = perf_counter()
+
+        result = rag_pipeline.answer(
+            query=args.query,
+            document_map=document_map,
+            mode=args.mode,
+            top_k=args.top_k
+        )
+
+        latency_ms = (perf_counter() - start) * 1000
+
+        print("\nAnswer:")
+        print("-" * 60)
+        print(result.answer)
+
+        print("\nRetrieved Sources:")
+
+        for index, source in enumerate(
+                result.sources,
+                start=1
+        ):
+            chunk = source.chunk
+            document = document_map[chunk.document_id]
+
+            page = (
+                chunk.page_number
+                if chunk.page_number is not None
+                else "N/A"
+            )
+
+            print(
+                f"[S{index}] "
+                f"{document.file_name} | "
+                f"Page: {page}"
+            )
+
+        print(f"\nRAG latency: {latency_ms:.2f} ms")
+
+        return
 
     print(f"\nQuery: {args.query}")
     print(f"Mode: {args.mode}")

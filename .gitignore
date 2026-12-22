@@ -17,3 +17,4 @@ __pycache__/
 # Local documents
 data/documents/*
 !data/documents/sample.txt
+/data/real_documents/
